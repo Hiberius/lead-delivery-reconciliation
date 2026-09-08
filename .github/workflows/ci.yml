@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.8", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python3 tests/test_leads.py
+      - name: end to end on the sample data
+        run: |
+          python3 scripts/leads.py normalize templates/raw.example.csv --country FR \
+            --out /tmp/clean.csv --rejects /tmp/resale.csv
+          python3 scripts/leads.py dedupe /tmp/clean.csv
+          python3 scripts/leads.py reconcile templates/sent.example.csv templates/network.example.csv --by-day
+          python3 scripts/leads.py cap templates/sent.example.csv --cap 15

@@ -1,0 +1,7 @@
+delivery_id,network_id,date,state,payout,failure
+d001,n5501,2026-09-07,sold,17.00,
+d002,n5502,2026-09-07,unsold,0,QUALITY_FAILURE
+d006,n5506,2026-09-08,sold,17.00,
+d007,n5507,2026-09-08,pending,0,
+d008,n5511,2026-09-08,sold,17.00,
+d999,n5599,2026-09-08,sold,17.00,

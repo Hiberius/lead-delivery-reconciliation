@@ -1,0 +1,6 @@
+delivery_id,network_id,sent_date,status
+d001,,2026-09-07,sent
+d002,,2026-09-07,sent
+d006,,2026-09-08,sent
+d007,,2026-09-08,sent
+d008,n5511,2026-09-08,rejected_local

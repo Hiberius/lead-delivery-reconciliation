@@ -1,0 +1,7 @@
+delivery_id,first_name,last_name,email,phone,zip_code,received_date
+d001,  marco ,ROSSI,Marco.Rossi@Example.COM ,+33612345678,75011,2026-09-07
+d002,anne-marie,dupont,anne@example.fr,06 12 34 56 79,1000,2026-09-07
+d003,jean,MARTIN,not-an-email,0033612345680,69003,2026-09-07
+d004,sophie,bernard,sophie@example.fr,12345,13001,2026-09-08
+d005,marco,rossi,Marco.Rossi@example.com,+33612345678,75011,2026-09-08
+d006,luc,petit,luc@example.fr,0712345681,,2026-09-08
