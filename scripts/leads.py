@@ -172,7 +172,7 @@ def normalize_row(row, country, zip_length=5):
 
 def dedupe(rows):
     """Duplicates by email, then by phone. Networks reject on both and charge you
-    for neither, but a duplicate you catch first is a lead you can resell."""
+    for neither, so catch them before you send."""
     seen_email, seen_phone = {}, {}
     unique, dupes = [], []
     for i, r in enumerate(rows):

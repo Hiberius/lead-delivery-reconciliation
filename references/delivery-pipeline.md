@@ -32,16 +32,16 @@ expensive. Reject locally rather than sending something doubtful.
 
 Networks reject duplicates and pay for neither copy. Check the email **and** the phone;
 the same person often submits both a personal and a work address. A duplicate you catch
-before delivery is a lead you can still resell.
+before delivery costs you nothing.
 
 Duplicates within a window are not the same problem as duplicates across networks. Keep
 the window explicit and long enough to cover the network's own deduplication period,
 which is usually longer than yours.
 
-## Rejects are inventory, not waste
+## Keep the rejects, with the reason
 
-A lead rejected for the wrong department, an out-of-scope postcode or a full cap is
-often perfectly sellable to a second buyer. Write rejects to a queue with the reason
+A lead rejected for the wrong department, an out-of-scope postcode or a full cap may
+suit a second buyer, but only if the person agreed to be contacted by them. Write rejects to a queue with the reason
 attached, and export them. Deleting them is throwing away paid traffic.
 
 ## The daily cap is consumed on the SENT date

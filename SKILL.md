@@ -85,10 +85,10 @@ settlement, and then the numbers move and nobody trusts them again.
 Rejecting a doubtful lead is cheaper than sending it. A network that charges for quality
 failures makes a rejected lead free and a bad lead expensive.
 
-## Rejects are inventory
+## Keep the rejects, with the reason
 
-A lead rejected for the wrong department, an out-of-scope postcode or a full cap is often
-sellable to a second buyer. Write rejects to a queue with the reason attached and export
+A lead rejected for the wrong department, an out-of-scope postcode or a full cap may suit a
+second buyer, but only if the person agreed to be contacted by them. Write rejects to a queue with the reason attached and export
 them. Deleting them throws away traffic you already paid for.
 
 ## Reference
